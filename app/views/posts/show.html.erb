@@ -1,8 +1,8 @@
 <h2><%= @post.title %></h2>
 <%= link_to "一覧に戻る", posts_path %>
-<%= link_to "編集", edit_post_path %>
+<%= link_to "編集", edit_post_path(@post) %>
 
-<p>開始日：<%= @post.start_date %></p>
-<p>終了日：<%= @post.end_date %></p>
-<p>終日：<%= @post.all_day %></p>
+<p>開始日：<%= @post.start_date.strftime("%Y/%m/%d") %></p>
+<p>終了日：<%= @post.end_date.strftime("%Y/%m/%d") %></p>
+<p>終日：<%= @post.all_day ? "〇" : "" %></p>
 <p>メモ：<%= @post.body %></p>

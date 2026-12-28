@@ -1,6 +1,6 @@
 class PostsController < ApplicationController
   def index
-    @posts = Post.all
+    @posts = Post.order(:id)
   end
   def show
     @post = Post.find(params[:id])
@@ -15,6 +15,7 @@ class PostsController < ApplicationController
     if @post.save
       redirect_to post_path(@post), notice: "スケジュールを登録しました"
     else
+      flash.now[:alert] = "スケジュールの登録に失敗しました"
       render :new, status: :unprocessable_entity
     end
   end
@@ -28,6 +29,7 @@ class PostsController < ApplicationController
     if @post.update(post_params)
       redirect_to post_path(@post), notice: "スケジュールを更新しました"
     else
+      flash.now[:alert] = "スケジュールの更新に失敗しました"
       render :edit, status: :unprocessable_entity
     end
   end
