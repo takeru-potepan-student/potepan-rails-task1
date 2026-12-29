@@ -1,5 +1,5 @@
-<h2><%= @post.title %></h2>
 <%= link_to "一覧に戻る", posts_path %>
+<h2><%= @post.title %></h2>
 <%= link_to "編集", edit_post_path(@post) %>
 
 <p>開始日：<%= @post.start_date.strftime("%Y/%m/%d") %></p>

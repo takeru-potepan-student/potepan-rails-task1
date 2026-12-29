@@ -13,3 +13,77 @@
  *= require_tree .
  *= require_self
  */
+.custom-navbar {
+    background-color: #1c1d3b;
+}
+
+body {
+    background-color: #f6f6f6;
+}
+
+.container {
+    max-width: 980px;
+}
+
+h2 {
+    font-size: 18px;
+    font-weight: bold;
+}
+
+.table {
+    font-size: 14px;
+    background-color: #fff;
+}
+
+.table td {
+    padding: 20px 16px
+}
+
+.table th {
+    padding: 10px 16px;
+}
+
+.navbar-brand {
+    font-size: 14px;
+    font-weight: bold;
+}
+
+.custom-navbar {
+    height: 50px;
+}
+
+.total-label, .total-unit {
+    font-size: 16px;
+}
+
+.total-count {
+    font-size: 20px;
+    font-weight: bold;
+}
+
+.today-label {
+    font-size: 14px;
+    color: #a2a2a4;
+}
+
+.card {
+    border: none;
+    margin-top: 40px;
+}
+
+.card-body {
+    padding: 24px;
+}
+
+.btn-primary {
+    font-size: 14px;
+    font-weight: bold;
+    background-color: #2962ff;
+    border-color: #2962ff;
+    padding: 12px 20px;
+}
+
+a {
+    color: #2962ff;
+    text-decoration: none;
+}
