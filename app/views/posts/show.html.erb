@@ -1,8 +1,30 @@
-<%= link_to "一覧に戻る", posts_path %>
-<h2><%= @post.title %></h2>
-<%= link_to "編集", edit_post_path(@post) %>
+<div class="form-wrapper">
+  <%= link_to "←一覧に戻る", posts_path, class: "back-link" %>
+  <div class="d-flex justify-content-between align-items-center mt-3">
+    <h2><%= @post.title %></h2>
+    <%= link_to "✐編集", edit_post_path(@post), class: "btn btn-outline-primary" %>
+  </div>
 
-<p>開始日：<%= @post.start_date.strftime("%Y/%m/%d") %></p>
-<p>終了日：<%= @post.end_date.strftime("%Y/%m/%d") %></p>
-<p>終日：<%= @post.all_day ? "〇" : "" %></p>
-<p>メモ：<%= @post.body %></p>
+  <div class="card">
+    <div class="card-body">
+      <table class="table table-bordered detail-table mb-0">
+        <tr>
+          <th>開始日</th>
+          <td><%= @post.start_date.strftime("%Y/%m/%d") %></td>
+        </tr>
+        <tr>
+          <th>終了日</th>
+          <td><%= @post.end_date.strftime("%Y/%m/%d") %></td>
+        </tr>
+        <tr>
+          <th>終日</th>
+          <td><%= @post.all_day ? "〇" : "" %></td>
+        </tr>
+        <tr>
+          <th>スケジュールメモ</th>
+          <td><%= @post.body %></td>
+        </tr>
+      </table>
+    </div>
+  </div>
+</div>

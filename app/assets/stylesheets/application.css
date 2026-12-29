@@ -15,10 +15,17 @@
  */
 .custom-navbar {
     background-color: #1c1d3b;
+    height: 50px;
 }
 
 body {
     background-color: #f6f6f6;
+    font-family: "Yu Gothic Medium", "游ゴシック Medium", YuGothic, sans-serif;
+}
+
+.back-link {
+    font-size: 12px;
+    font-weight: bold;
 }
 
 .container {
@@ -48,10 +55,6 @@ h2 {
     font-weight: bold;
 }
 
-.custom-navbar {
-    height: 50px;
-}
-
 .total-label, .total-unit {
     font-size: 16px;
 }
@@ -69,6 +72,7 @@ h2 {
 .card {
     border: none;
     margin-top: 40px;
+    box-shadow: 0 2px 8px rgba(0, 0, 0, 0.08);
 }
 
 .card-body {
@@ -86,4 +90,70 @@ h2 {
 a {
     color: #2962ff;
     text-decoration: none;
+}
+
+.form-wrapper {
+    max-width: 640px;
+    margin: 0 auto;
+}
+
+.required::after {
+    content: "*";
+    color: red;
+    margin-left: 4px
+}
+
+.btn-outline-primary, .btn-outline-secondary {
+    font-size: 14px;
+    font-weight: bold;
+    padding: 12px 20px;
+}
+
+.btn-outline-secondary {
+    color: #333;
+    border-color: #e0e0e0;
+}
+
+.btn-outline-secondary:hover {
+    color: #333;
+    background-color: transparent;
+    border-color: #e0e0e0;
+}
+
+.btn-outline-primary {
+    color: #2962ff;
+    border-color: #2962ff;
+}
+
+.btn-outline-primary:hover {
+    color: #2962ff;
+    background-color: transparent;
+}
+
+.form-wrapper .card {
+    margin-top: 18px;
+}
+
+.detail-table th {
+    width: 144px;
+    padding: 20px 16px;
+    background-color: #F7F9FC;
+    white-space: nowrap;
+}
+
+label {
+    font-size: 14px;
+    font-weight: bold;
+}
+
+textarea.form-control {
+    height: 124px;
+}
+
+.form-label {
+    margin-bottom: 8px;
+}
+
+.all-day-label {
+    font-weight: normal;
 }
