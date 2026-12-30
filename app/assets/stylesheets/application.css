@@ -254,3 +254,17 @@ textarea.form-control {
 .dtp .dtp-buttons {
     padding: 0 22px 14px !important;
 }
+
+.modal-header, .modal-footer {
+    border-bottom: none;
+    border-top: none
+}
+
+.modal-title {
+    font-size: 18px;
+    font-weight: bold;
+}
+
+.modal-body {
+    white-space: pre-line;
+}

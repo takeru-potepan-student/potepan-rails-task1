@@ -15,3 +15,17 @@ function setupDatePicker() {
 
 document.addEventListener("turbo:load", setupDatePicker);
 document.addEventListener("turbo:render", setupDatePicker);
+
+function updateDisplay(message) {
+  $("#modal-id").text(message);
+  var exampleModal = new bootstrap.Modal(document.getElementById('exampleModal'))
+  exampleModal.show()
+  return new Promise((resolve, reject) => {
+    $("#modal-ok").off("click").on("click", function() {
+      resolve(true);
+      exampleModal.hide()
+    });
+  });
+}
+
+Turbo.config.forms.confirm = updateDisplay

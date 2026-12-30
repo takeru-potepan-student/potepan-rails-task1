@@ -18,7 +18,7 @@
         <td><%= post.updated_at.strftime("%Y/%m/%d %H:%M") %></td>
         <td><%= link_to "詳細", post %></td>
         <td><%= link_to "編集", edit_post_path(post) %></td>
-        <td><%= link_to "削除", post, data: { turbo_method: :delete, turbo_confirm: "予定を削除しますか？" } %></td>
+        <td><%= link_to "削除", post, data: { turbo_method: :delete, turbo_confirm: "「#{post.title}」を削除してよろしいですか？\nこの操作は取り消せません。"} %></td>
       </tr>
       <% end %>
   </table>
