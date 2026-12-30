@@ -4,21 +4,21 @@
 
       <div class="col-md-12">
         <%= form.label :title, "タイトル", class: "form-label required" %>
-        <%= form.text_field :title, class: "form-control" %>
+        <%= form.text_field :title, class: "form-control", placeholder: "タイトル" %>
         <% post.errors.full_messages_for(:title).each do |msg| %>
           <p class="error-message"><%= msg %></p>
           <% end %>
       </div>
       <div class="col-md-6">
         <%= form.label :start_date, "開始日", class: "form-label required" %>
-        <%= form.date_field :start_date, class: "form-control" %>
+        <%= form.text_field :start_date, value: post.start_date&.strftime("%Y/%m/%d"), class: "form-control js-picker", placeholder: "---- / -- / --" %>
         <% post.errors.full_messages_for(:start_date).each do |msg| %>
           <p class="error-message"><%= msg %></p>
           <% end %>
       </div>
       <div class="col-md-6">
         <%= form.label :end_date, "終了日", class: "form-label required" %>
-        <%= form.date_field :end_date, class: "form-control" %>
+        <%= form.text_field :end_date, value: post.end_date&.strftime("%Y/%m/%d"), class: "form-control js-picker", placeholder: "---- / -- / --" %>
         <% post.errors.full_messages_for(:end_date).each do |msg| %>
           <p class="error-message"><%= msg %></p>
           <% end %>

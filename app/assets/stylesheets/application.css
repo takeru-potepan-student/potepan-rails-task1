@@ -188,3 +188,69 @@ textarea.form-control {
 .alert-alert {
     background-color: #ff4949;
 }
+
+.js-picker {
+    background-image: url("https://cdn.jsdelivr.net/npm/bootstrap-icons@1.11.3/icons/calendar.svg");
+    background-repeat: no-repeat;
+    background-position: right 16px center;
+}
+
+.dtp .dtp-content {
+    max-width: 360px;
+    border-radius: 6px;
+}
+
+/* 緑の部分の文字を隠す */
+.dtp .dtp-header,
+.dtp .dtp-actual-num,
+.dtp .dtp-actual-year,
+.dtp .dtp-actual-month,
+.dtp .dtp-date > div:last-of-type,
+.dtp .dtp-date .clearfix {
+    display: none;
+}
+
+.dtp .dtp-date {
+    position: absolute;
+    width: 100%;
+    padding: 28px !important;
+    background: transparent !important;
+}
+
+.dtp .dtp-date > div:first-of-type {
+    display: flex !important;
+    justify-content: space-between;
+}
+
+.dtp .p10 > a {
+    color: #333;
+}
+
+.dtp .dtp-picker {
+    padding: 28px 28px 0 !important;
+}
+
+.dtp table.dtp-picker-days tr > td > a.selected {
+    background: #2962ff;
+}
+
+.dtp .dtp-picker-days td > a {
+    padding: 10px !important;
+    font-size: 14px !important;
+}
+
+.dtp .dtp-picker .dtp-picker-month {
+    padding-bottom: 10px !important;
+}
+
+.dtp .dtp-picker-days thead {
+    height: 40px;
+}
+
+.dtp .dtp-picker .dtp-picker-days th {
+    border-bottom: none;
+}
+
+.dtp .dtp-buttons {
+    padding: 0 22px 14px !important;
+}
