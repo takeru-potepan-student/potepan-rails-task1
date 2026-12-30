@@ -1,25 +1,27 @@
 <div class="card">
   <div class="card-body">
     <%= form_with model: post, html: { class: "row g-3" } do |form| %>
-      <% if post.errors.any? %>
-        <ul class="errors">
-          <% post.errors.full_messages.each do |msg| %>
-            <li><%= msg %></li>
-          <% end %>
-        </ul>
-      <% end %>
 
       <div class="col-md-12">
         <%= form.label :title, "タイトル", class: "form-label required" %>
         <%= form.text_field :title, class: "form-control" %>
+        <% post.errors.full_messages_for(:title).each do |msg| %>
+          <p class="error-message"><%= msg %></p>
+          <% end %>
       </div>
       <div class="col-md-6">
         <%= form.label :start_date, "開始日", class: "form-label required" %>
         <%= form.date_field :start_date, class: "form-control" %>
+        <% post.errors.full_messages_for(:start_date).each do |msg| %>
+          <p class="error-message"><%= msg %></p>
+          <% end %>
       </div>
       <div class="col-md-6">
         <%= form.label :end_date, "終了日", class: "form-label required" %>
         <%= form.date_field :end_date, class: "form-control" %>
+        <% post.errors.full_messages_for(:end_date).each do |msg| %>
+          <p class="error-message"><%= msg %></p>
+          <% end %>
       </div>
       <div class="col-md-12 d-flex align-items-center gap-2">
         <%= form.check_box :all_day, class: "form-check-input mt-0" %>
@@ -28,6 +30,9 @@
       <div class="col-md-12">
         <%= form.label :body, "スケジュールメモ", class: "form-label" %>
         <%= form.text_area :body, maxlength: 500, class: "form-control", placeholder: "メモを入力する" %>
+        <% post.errors.full_messages_for(:body).each do |msg| %>
+          <p class="error-message"><%= msg %></p>
+          <% end %>      
       </div>
       <div class="d-flex gap-2 justify-content-end">
         <%= link_to "キャンセル", posts_path, class: "btn btn-outline-secondary" %>

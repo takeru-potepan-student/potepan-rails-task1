@@ -157,3 +157,34 @@ textarea.form-control {
 .all-day-label {
     font-weight: normal;
 }
+
+.form-control {
+    font-size: 14px;
+}
+
+.error-message {
+    color: #ff4949;
+    font-size: 12px;
+    margin-top: 4px;
+    margin-bottom: 0;
+}
+
+.alert {
+    position: fixed;
+    bottom: 24px;
+    left: 0;
+    right: 0;
+    margin: 0 auto;
+    width: fit-content;
+    min-width: 288px;
+    padding: 16px;
+    border-radius: 4px;
+    font-size: 14px;
+    color: #fff;
+    background-color: #000;
+    z-index: 1;
+}
+
+.alert-alert {
+    background-color: #ff4949;
+}
