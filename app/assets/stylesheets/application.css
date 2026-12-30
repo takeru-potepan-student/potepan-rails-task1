@@ -13,3 +13,258 @@
  *= require_tree .
  *= require_self
  */
+.custom-navbar {
+    background-color: #1c1d3b;
+    height: 50px;
+}
+
+body {
+    background-color: #f6f6f6;
+    font-family: "Yu Gothic Medium", "游ゴシック Medium", YuGothic, sans-serif;
+}
+
+.back-link {
+    font-size: 12px;
+    font-weight: bold;
+}
+
+.container {
+    max-width: 980px;
+}
+
+h2 {
+    font-size: 18px;
+    font-weight: bold;
+}
+
+.table {
+    font-size: 14px;
+    background-color: #fff;
+}
+
+.table td {
+    padding: 20px 16px
+}
+
+.table th {
+    padding: 10px 16px;
+}
+
+.navbar-brand {
+    font-size: 14px;
+    font-weight: bold;
+}
+
+.total-label, .total-unit {
+    font-size: 16px;
+}
+
+.total-count {
+    font-size: 20px;
+    font-weight: bold;
+}
+
+.today-label {
+    font-size: 14px;
+    color: #a2a2a4;
+}
+
+.card {
+    border: none;
+    margin-top: 40px;
+    box-shadow: 0 2px 8px rgba(0, 0, 0, 0.08);
+}
+
+.card-body {
+    padding: 24px;
+}
+
+.btn-primary {
+    font-size: 14px;
+    font-weight: bold;
+    background-color: #2962ff;
+    border-color: #2962ff;
+    padding: 12px 20px;
+}
+
+a {
+    color: #2962ff;
+    text-decoration: none;
+}
+
+.form-wrapper {
+    max-width: 640px;
+    margin: 0 auto;
+}
+
+.required::after {
+    content: "*";
+    color: red;
+    margin-left: 4px
+}
+
+.btn-outline-primary, .btn-outline-secondary {
+    font-size: 14px;
+    font-weight: bold;
+    padding: 12px 20px;
+}
+
+.btn-outline-secondary {
+    color: #333;
+    border-color: #e0e0e0;
+}
+
+.btn-outline-secondary:hover {
+    color: #333;
+    background-color: transparent;
+    border-color: #e0e0e0;
+}
+
+.btn-outline-primary {
+    color: #2962ff;
+    border-color: #2962ff;
+}
+
+.btn-outline-primary:hover {
+    color: #2962ff;
+    background-color: transparent;
+}
+
+.form-wrapper .card {
+    margin-top: 18px;
+}
+
+.detail-table th {
+    width: 144px;
+    padding: 20px 16px;
+    background-color: #F7F9FC;
+    white-space: nowrap;
+}
+
+label {
+    font-size: 14px;
+    font-weight: bold;
+}
+
+textarea.form-control {
+    height: 124px;
+}
+
+.form-label {
+    margin-bottom: 8px;
+}
+
+.all-day-label {
+    font-weight: normal;
+}
+
+.form-control {
+    font-size: 14px;
+}
+
+.error-message {
+    color: #ff4949;
+    font-size: 12px;
+    margin-top: 4px;
+    margin-bottom: 0;
+}
+
+.alert {
+    position: fixed;
+    bottom: 24px;
+    left: 0;
+    right: 0;
+    margin: 0 auto;
+    width: fit-content;
+    min-width: 288px;
+    padding: 16px;
+    border-radius: 4px;
+    font-size: 14px;
+    color: #fff;
+    background-color: #000;
+    z-index: 1;
+}
+
+.alert-alert {
+    background-color: #ff4949;
+}
+
+.js-picker {
+    background-image: url("https://cdn.jsdelivr.net/npm/bootstrap-icons@1.11.3/icons/calendar.svg");
+    background-repeat: no-repeat;
+    background-position: right 16px center;
+}
+
+.dtp .dtp-content {
+    max-width: 360px;
+    border-radius: 6px;
+}
+
+/* 緑の部分の文字を隠す */
+.dtp .dtp-header,
+.dtp .dtp-actual-num,
+.dtp .dtp-actual-year,
+.dtp .dtp-actual-month,
+.dtp .dtp-date > div:last-of-type,
+.dtp .dtp-date .clearfix {
+    display: none;
+}
+
+.dtp .dtp-date {
+    position: absolute;
+    width: 100%;
+    padding: 28px !important;
+    background: transparent !important;
+}
+
+.dtp .dtp-date > div:first-of-type {
+    display: flex !important;
+    justify-content: space-between;
+}
+
+.dtp .p10 > a {
+    color: #333;
+}
+
+.dtp .dtp-picker {
+    padding: 28px 28px 0 !important;
+}
+
+.dtp table.dtp-picker-days tr > td > a.selected {
+    background: #2962ff;
+}
+
+.dtp .dtp-picker-days td > a {
+    padding: 10px !important;
+    font-size: 14px !important;
+}
+
+.dtp .dtp-picker .dtp-picker-month {
+    padding-bottom: 10px !important;
+}
+
+.dtp .dtp-picker-days thead {
+    height: 40px;
+}
+
+.dtp .dtp-picker .dtp-picker-days th {
+    border-bottom: none;
+}
+
+.dtp .dtp-buttons {
+    padding: 0 22px 14px !important;
+}
+
+.modal-header, .modal-footer {
+    border-bottom: none;
+    border-top: none
+}
+
+.modal-title {
+    font-size: 18px;
+    font-weight: bold;
+}
+
+.modal-body {
+    white-space: pre-line;
+}
